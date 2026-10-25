@@ -1,6 +1,6 @@
 class Config(object):
     DEBUG = False
-    SEASON = '2026'
+    SEASON = '2027'
 
 class ProductionConfig(Config):
     DEBUG = False
